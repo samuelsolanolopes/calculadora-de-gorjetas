@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de gorjetas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="container">
+        <h1>Calculadora de gorjetas</h1>
+        <p>Insira o valor da conta e a porcentagem da gorjeta para calcular o total.</p>
+
+        <label for="conta">Valor da fatura:</label> <br>
+        <input type="number" id="conta"> <br>
+
+        <label for="gorjeta">Percentual de gorjeta:</label> <br>
+        <input type="number" id="gorjeta"> <br>
+
+        <button id="calcular" onclick="calcular()">CALCULAR</button> <br>
+
+        <label for="total">Total: </label>
+        <span id="total"></span>
+    </div>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
